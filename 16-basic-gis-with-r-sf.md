@@ -58,7 +58,7 @@ x <- opq(bbox = bb) |>
 
 ``` error
 Error in `httr2::req_perform()` at osmdata/R/overpass-query.R:37:9:
-! HTTP 429 Too Many Requests.
+! HTTP 502 Bad Gateway.
 ```
 
 ``` r
